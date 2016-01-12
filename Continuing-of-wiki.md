@@ -1,2 +1,0 @@
-## Making list and graph of program space content (variables, arrays, lists, objects, function and etc.)
-![Program space content](https://github.com/GaZpaR/CppCode_parser/blob/master/graphs/progspace_content.png)
